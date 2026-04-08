@@ -4,10 +4,10 @@
   "private": true,
   "description": "Welo High Tech demo — Vite React client + Express for Heroku",
   "engines": {
-    "node": ">=20"
+    "node": "22.x"
   },
   "scripts": {
-    "postinstall": "npm install --prefix client",
+    "postinstall": "npm install --prefix client --include=dev",
     "start": "node server.js",
     "build": "npm run build --prefix client",
     "heroku-postbuild": "npm run build --prefix client"
