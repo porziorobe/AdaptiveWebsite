@@ -1,0 +1,167 @@
+.section {
+  padding: 4rem 1.25rem;
+  background: linear-gradient(180deg, var(--color-bg-deep) 0%, #0b1829 100%);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.heading {
+  margin: 0 0 2.5rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  border-color: rgba(0, 112, 210, 0.35);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.cardTop {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 0;
+  align-items: stretch;
+}
+
+@media (max-width: 640px) {
+  .cardTop {
+    grid-template-columns: 1fr;
+  }
+}
+
+.imageWrap {
+  min-height: 180px;
+  background: var(--color-bg-elevated);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+}
+
+.cardBody {
+  padding: 1.25rem 1.35rem;
+}
+
+.cardTitle {
+  margin: 0 0 0.65rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.desc {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.featured {
+  padding: 1.15rem 1.35rem;
+  border-top: 1px solid var(--color-border);
+  background: rgba(0, 112, 210, 0.06);
+}
+
+.featureTitle {
+  margin: 0 0 0.35rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.featureBlurb {
+  margin: 0 0 0.85rem;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.featureCta {
+  display: inline-flex;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-accent-hover);
+  transition: color 0.12s ease;
+}
+
+.featureCta:hover {
+  color: #fff;
+}
+
+.articles {
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 0 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.article {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.article:last-child {
+  border-bottom: none;
+}
+
+.articleLink {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.85rem 1.35rem;
+  transition: background 0.12s ease;
+}
+
+.articleLink:hover {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--color-text);
+}
+
+.articleTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.articleMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  background: var(--color-bg-elevated);
+  font-weight: 600;
+  color: var(--color-accent-hover);
+}

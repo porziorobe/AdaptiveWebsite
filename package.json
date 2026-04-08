@@ -1,0 +1,19 @@
+{
+  "name": "adaptive-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Welo High Tech demo — Vite React client + Express for Heroku",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "npm install --prefix client",
+    "start": "node server.js",
+    "build": "npm run build --prefix client",
+    "heroku-postbuild": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.21.2"
+  }
+}
